@@ -1,0 +1,19 @@
+# PipeBeam Configuration
+# Place at ~/.config/pipebeam/config.toml or pass via --config
+
+[slack]
+webhook_url = "YOUR_SLACK_WEBHOOK_URL_HERE"
+username = "PipeBeam"
+icon_emoji = ":satellite:"
+
+[gchat]
+webhook_url = "YOUR_GOOGLE_CHAT_WEBHOOK_URL_HERE"
+# thread_key = "my-deploy-thread"
+
+[buffer]
+flush_interval_ms = 2000
+max_buffer_bytes = 3000
+
+[alerts]
+patterns = ["ERROR", "FATAL", "panic"]
+alert_on_exit = true
